@@ -1,34 +1,10 @@
 [
   {
-    "title": "New Zealand 133/3 &  356/10 * v India 246/10 ",
+    "title": "New Zealand 300/5 &  356/10 * v India 246/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1539443.html?CMP=OTC-RSS ",
-    "away": "New Zealand 133/3 &  356/10 *",
+    "away": "New Zealand 300/5 &  356/10 *",
     "home": "India 246/10",
-    "description": "New Zealand 133/3 &  356/10 * v India 246/10 ",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Pakistan A 216/9  v Sri Lanka A 220/9 *",
-    "link": "http://www.cricinfo.com/ci/engine/match/1562356.html?CMP=OTC-RSS ",
-    "away": "Pakistan A 216/9",
-    "home": "Sri Lanka A 220/9 *",
-    "description": "Pakistan A 216/9  v Sri Lanka A 220/9 *",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Abu Dhabi Knight Riders 213/6  v Sharjah Warriorz 210/3 *",
-    "link": "http://www.cricinfo.com/ci/engine/match/1557453.html?CMP=OTC-RSS ",
-    "away": "Abu Dhabi Knight Riders 213/6",
-    "home": "Sharjah Warriorz 210/3 *",
-    "description": "Abu Dhabi Knight Riders 213/6  v Sharjah Warriorz 210/3 *",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Desert Vipers 118/9  v Gulf Giants 120/6 *",
-    "link": "http://www.cricinfo.com/ci/engine/match/1557454.html?CMP=OTC-RSS ",
-    "away": "Desert Vipers 118/9",
-    "home": "Gulf Giants 120/6 *",
-    "description": "Desert Vipers 118/9  v Gulf Giants 120/6 *",
+    "description": "New Zealand 300/5 &  356/10 * v India 246/10 ",
     "status": "Live/Recent"
   },
   {
@@ -69,6 +45,14 @@
     "away": "Baroda",
     "home": "Delhi",
     "description": "Baroda v Delhi",
+    "status": "Live/Recent"
+  },
+  {
+    "title": "Abu Dhabi Knight Riders v MI Emirates",
+    "link": "http://www.cricinfo.com/ci/engine/match/1557455.html?CMP=OTC-RSS ",
+    "away": "Abu Dhabi Knight Riders",
+    "home": "MI Emirates",
+    "description": "Abu Dhabi Knight Riders v MI Emirates",
     "status": "Live/Recent"
   }
 ]
