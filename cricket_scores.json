@@ -1,58 +1,42 @@
 [
   {
-    "title": "New Zealand 356/10 &  307/5  v India 246/10 &  148/1 *",
-    "link": "http://www.cricinfo.com/ci/engine/match/1539443.html?CMP=OTC-RSS ",
-    "away": "New Zealand 356/10 &  307/5",
-    "home": "India 246/10 &  148/1 *",
-    "description": "New Zealand 356/10 &  307/5  v India 246/10 &  148/1 *",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Abu Dhabi Knight Riders 146/9  v MI Emirates 147/6 *",
-    "link": "http://www.cricinfo.com/ci/engine/match/1557455.html?CMP=OTC-RSS ",
-    "away": "Abu Dhabi Knight Riders 146/9",
-    "home": "MI Emirates 147/6 *",
-    "description": "Abu Dhabi Knight Riders 146/9  v MI Emirates 147/6 *",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Lumbini Province Under-19s v Madhesh Province Under-19s",
+    "title": "Lumbini Province Under-19s 57/10 * v Madhesh Province Under-19s 101/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1564164.html?CMP=OTC-RSS ",
-    "away": "Lumbini Province Under-19s",
-    "home": "Madhesh Province Under-19s",
-    "description": "Lumbini Province Under-19s v Madhesh Province Under-19s",
+    "away": "Lumbini Province Under-19s 57/10 *",
+    "home": "Madhesh Province Under-19s 101/10",
+    "description": "Lumbini Province Under-19s 57/10 * v Madhesh Province Under-19s 101/10 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Bagmati Province Under-19s v Karnali Province Under-19s",
+    "title": "Bagmati Province Under-19s 158/10 * v Karnali Province Under-19s 184/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1564165.html?CMP=OTC-RSS ",
-    "away": "Bagmati Province Under-19s",
-    "home": "Karnali Province Under-19s",
-    "description": "Bagmati Province Under-19s v Karnali Province Under-19s",
+    "away": "Bagmati Province Under-19s 158/10 *",
+    "home": "Karnali Province Under-19s 184/10",
+    "description": "Bagmati Province Under-19s 158/10 * v Karnali Province Under-19s 184/10 ",
     "status": "Live/Recent"
   },
   {
-    "title": "South Africa A v England Lions",
+    "title": "South Africa A 282/6 * v England Lions",
     "link": "http://www.cricinfo.com/ci/engine/match/1563424.html?CMP=OTC-RSS ",
-    "away": "South Africa A",
+    "away": "South Africa A 282/6 *",
     "home": "England Lions",
-    "description": "South Africa A v England Lions",
+    "description": "South Africa A 282/6 * v England Lions",
     "status": "Live/Recent"
   },
   {
-    "title": "South Africa v Bangladesh",
+    "title": "South Africa v Bangladesh 236/8 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1525664.html?CMP=OTC-RSS ",
     "away": "South Africa",
-    "home": "Bangladesh",
-    "description": "South Africa v Bangladesh",
+    "home": "Bangladesh 236/8 *",
+    "description": "South Africa v Bangladesh 236/8 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Melbourne Renegades Women v Brisbane Heat Women",
+    "title": "Melbourne Renegades Women 133/10  v Brisbane Heat Women 133/6 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1543984.html?CMP=OTC-RSS ",
-    "away": "Melbourne Renegades Women",
-    "home": "Brisbane Heat Women",
-    "description": "Melbourne Renegades Women v Brisbane Heat Women",
+    "away": "Melbourne Renegades Women 133/10",
+    "home": "Brisbane Heat Women 133/6 *",
+    "description": "Melbourne Renegades Women 133/10  v Brisbane Heat Women 133/6 *",
     "status": "Live/Recent"
   },
   {
