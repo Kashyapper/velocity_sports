@@ -1,18 +1,10 @@
 [
   {
-    "title": "Australia 294/6 * v New Zealand",
+    "title": "Australia 379/10  v New Zealand 94/1 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1528711.html?CMP=OTC-RSS ",
-    "away": "Australia 294/6 *",
-    "home": "New Zealand",
-    "description": "Australia 294/6 * v New Zealand",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Pakistan Under-19s 270/9  v England Under-19s 151/10 *",
-    "link": "http://www.cricinfo.com/ci/engine/match/1564326.html?CMP=OTC-RSS ",
-    "away": "Pakistan Under-19s 270/9",
-    "home": "England Under-19s 151/10 *",
-    "description": "Pakistan Under-19s 270/9  v England Under-19s 151/10 *",
+    "away": "Australia 379/10",
+    "home": "New Zealand 94/1 *",
+    "description": "Australia 379/10  v New Zealand 94/1 *",
     "status": "Live/Recent"
   },
   {
@@ -48,75 +40,59 @@
     "status": "Live/Recent"
   },
   {
-    "title": "Chennai Singams 180/5 * v Majhi Mumbai 198/4 ",
-    "link": "http://www.cricinfo.com/ci/engine/match/1564773.html?CMP=OTC-RSS ",
-    "away": "Chennai Singams 180/5 *",
-    "home": "Majhi Mumbai 198/4",
-    "description": "Chennai Singams 180/5 * v Majhi Mumbai 198/4 ",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Sharjah Warriorz 183/5  v Abu Dhabi Knight Riders 158/5 *",
-    "link": "http://www.cricinfo.com/ci/engine/match/1557466.html?CMP=OTC-RSS ",
-    "away": "Sharjah Warriorz 183/5",
-    "home": "Abu Dhabi Knight Riders 158/5 *",
-    "description": "Sharjah Warriorz 183/5  v Abu Dhabi Knight Riders 158/5 *",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "New Zealand Women v Bangladesh Women",
+    "title": "New Zealand Women 177/2  v Bangladesh Women 107/7 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1539521.html?CMP=OTC-RSS ",
-    "away": "New Zealand Women",
-    "home": "Bangladesh Women",
-    "description": "New Zealand Women v Bangladesh Women",
+    "away": "New Zealand Women 177/2",
+    "home": "Bangladesh Women 107/7 *",
+    "description": "New Zealand Women 177/2  v Bangladesh Women 107/7 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Nepal v United Arab Emirates",
+    "title": "Nepal 141/10  v United Arab Emirates 48/7 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1561110.html?CMP=OTC-RSS ",
-    "away": "Nepal",
-    "home": "United Arab Emirates",
-    "description": "Nepal v United Arab Emirates",
+    "away": "Nepal 141/10",
+    "home": "United Arab Emirates 48/7 *",
+    "description": "Nepal 141/10  v United Arab Emirates 48/7 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Kuwait v Namibia",
+    "title": "Kuwait 58/3 * v Namibia 391/5 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1561111.html?CMP=OTC-RSS ",
-    "away": "Kuwait",
-    "home": "Namibia",
-    "description": "Kuwait v Namibia",
+    "away": "Kuwait 58/3 *",
+    "home": "Namibia 391/5",
+    "description": "Kuwait 58/3 * v Namibia 391/5 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Lumbini Province Under-19s v Madhesh Province Under-19s",
+    "title": "Lumbini Province Under-19s 122/10  v Madhesh Province Under-19s 58/10 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1564178.html?CMP=OTC-RSS ",
-    "away": "Lumbini Province Under-19s",
-    "home": "Madhesh Province Under-19s",
-    "description": "Lumbini Province Under-19s v Madhesh Province Under-19s",
+    "away": "Lumbini Province Under-19s 122/10",
+    "home": "Madhesh Province Under-19s 58/10 *",
+    "description": "Lumbini Province Under-19s 122/10  v Madhesh Province Under-19s 58/10 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Karnali Province Women v Sudur Paschim Province Women",
+    "title": "Karnali Province Women 58/10  v Sudur Paschim Province Women 59/3 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1565351.html?CMP=OTC-RSS ",
-    "away": "Karnali Province Women",
-    "home": "Sudur Paschim Province Women",
-    "description": "Karnali Province Women v Sudur Paschim Province Women",
+    "away": "Karnali Province Women 58/10",
+    "home": "Sudur Paschim Province Women 59/3 *",
+    "description": "Karnali Province Women 58/10  v Sudur Paschim Province Women 59/3 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Koshi Province Women v Tribhuwan Army Club Women",
+    "title": "Koshi Province Women 25/3 * v Tribhuwan Army Club Women",
     "link": "http://www.cricinfo.com/ci/engine/match/1565352.html?CMP=OTC-RSS ",
-    "away": "Koshi Province Women",
+    "away": "Koshi Province Women 25/3 *",
     "home": "Tribhuwan Army Club Women",
-    "description": "Koshi Province Women v Tribhuwan Army Club Women",
+    "description": "Koshi Province Women 25/3 * v Tribhuwan Army Club Women",
     "status": "Live/Recent"
   },
   {
-    "title": "Armed Police Force Women v Lumbini Province Women",
+    "title": "Armed Police Force Women v Lumbini Province Women 39 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1565353.html?CMP=OTC-RSS ",
     "away": "Armed Police Force Women",
-    "home": "Lumbini Province Women",
-    "description": "Armed Police Force Women v Lumbini Province Women",
+    "home": "Lumbini Province Women 39 *",
+    "description": "Armed Police Force Women v Lumbini Province Women 39 *",
     "status": "Live/Recent"
   },
   {
@@ -133,6 +109,30 @@
     "away": "Bengaluru Strikers",
     "home": "Delhi Superheros",
     "description": "Bengaluru Strikers v Delhi Superheros",
+    "status": "Live/Recent"
+  },
+  {
+    "title": "Dubai Capitals v Gulf Giants",
+    "link": "http://www.cricinfo.com/ci/engine/match/1557467.html?CMP=OTC-RSS ",
+    "away": "Dubai Capitals",
+    "home": "Gulf Giants",
+    "description": "Dubai Capitals v Gulf Giants",
+    "status": "Live/Recent"
+  },
+  {
+    "title": "South Africa v Bangladesh",
+    "link": "http://www.cricinfo.com/ci/engine/match/1525667.html?CMP=OTC-RSS ",
+    "away": "South Africa",
+    "home": "Bangladesh",
+    "description": "South Africa v Bangladesh",
+    "status": "Live/Recent"
+  },
+  {
+    "title": "West Indies Women v Pakistan Women",
+    "link": "http://www.cricinfo.com/ci/engine/match/1564609.html?CMP=OTC-RSS ",
+    "away": "West Indies Women",
+    "home": "Pakistan Women",
+    "description": "West Indies Women v Pakistan Women",
     "status": "Live/Recent"
   }
 ]
