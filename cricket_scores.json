@@ -1,18 +1,10 @@
 [
   {
-    "title": "Australia 185/4 &  379/10 * v New Zealand 480/10 ",
+    "title": "Australia 307/6 &  379/10 * v New Zealand 480/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1528711.html?CMP=OTC-RSS ",
-    "away": "Australia 185/4 &  379/10 *",
+    "away": "Australia 307/6 &  379/10 *",
     "home": "New Zealand 480/10",
-    "description": "Australia 185/4 &  379/10 * v New Zealand 480/10 ",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "West Indies Women v Pakistan Women 107/7 *",
-    "link": "http://www.cricinfo.com/ci/engine/match/1564610.html?CMP=OTC-RSS ",
-    "away": "West Indies Women",
-    "home": "Pakistan Women 107/7 *",
-    "description": "West Indies Women v Pakistan Women 107/7 *",
+    "description": "Australia 307/6 &  379/10 * v New Zealand 480/10 ",
     "status": "Live/Recent"
   },
   {
@@ -24,35 +16,35 @@
     "status": "Live/Recent"
   },
   {
-    "title": "Kuwait v Uganda",
+    "title": "Kuwait 231/10 * v Uganda 246/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1561114.html?CMP=OTC-RSS ",
-    "away": "Kuwait",
-    "home": "Uganda",
-    "description": "Kuwait v Uganda",
+    "away": "Kuwait 231/10 *",
+    "home": "Uganda 246/10",
+    "description": "Kuwait 231/10 * v Uganda 246/10 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Italy v United Arab Emirates",
+    "title": "Italy 187/10  v United Arab Emirates 193/4 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1561115.html?CMP=OTC-RSS ",
-    "away": "Italy",
-    "home": "United Arab Emirates",
-    "description": "Italy v United Arab Emirates",
+    "away": "Italy 187/10",
+    "home": "United Arab Emirates 193/4 *",
+    "description": "Italy 187/10  v United Arab Emirates 193/4 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Lumbini Province Women v Tribhuwan Army Club Women",
+    "title": "Lumbini Province Women 22/7  v Tribhuwan Army Club Women 25 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1565357.html?CMP=OTC-RSS ",
-    "away": "Lumbini Province Women",
-    "home": "Tribhuwan Army Club Women",
-    "description": "Lumbini Province Women v Tribhuwan Army Club Women",
+    "away": "Lumbini Province Women 22/7",
+    "home": "Tribhuwan Army Club Women 25 *",
+    "description": "Lumbini Province Women 22/7  v Tribhuwan Army Club Women 25 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Indonesia Women Under-19s v Thailand Women Under-19s",
+    "title": "Indonesia Women Under-19s 98/10  v Thailand Women Under-19s 98/6 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1566120.html?CMP=OTC-RSS ",
-    "away": "Indonesia Women Under-19s",
-    "home": "Thailand Women Under-19s",
-    "description": "Indonesia Women Under-19s v Thailand Women Under-19s",
+    "away": "Indonesia Women Under-19s 98/10",
+    "home": "Thailand Women Under-19s 98/6 *",
+    "description": "Indonesia Women Under-19s 98/10  v Thailand Women Under-19s 98/6 *",
     "status": "Live/Recent"
   },
   {
@@ -64,51 +56,51 @@
     "status": "Live/Recent"
   },
   {
-    "title": "Armed Police Force Women v Koshi Province Women",
+    "title": "Armed Police Force Women 78/6  v Koshi Province Women 32/6 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1565358.html?CMP=OTC-RSS ",
-    "away": "Armed Police Force Women",
-    "home": "Koshi Province Women",
-    "description": "Armed Police Force Women v Koshi Province Women",
+    "away": "Armed Police Force Women 78/6",
+    "home": "Koshi Province Women 32/6 *",
+    "description": "Armed Police Force Women 78/6  v Koshi Province Women 32/6 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Gandaki Province Women v Karnali Province Women",
+    "title": "Gandaki Province Women 112/7  v Karnali Province Women 103/7 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1565359.html?CMP=OTC-RSS ",
-    "away": "Gandaki Province Women",
-    "home": "Karnali Province Women",
-    "description": "Gandaki Province Women v Karnali Province Women",
+    "away": "Gandaki Province Women 112/7",
+    "home": "Karnali Province Women 103/7 *",
+    "description": "Gandaki Province Women 112/7  v Karnali Province Women 103/7 *",
     "status": "Live/Recent"
   },
   {
-    "title": "India v Sri Lanka",
+    "title": "India 340/10  v Sri Lanka 51/2 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1529235.html?CMP=OTC-RSS ",
-    "away": "India",
-    "home": "Sri Lanka",
-    "description": "India v Sri Lanka",
+    "away": "India 340/10",
+    "home": "Sri Lanka 51/2 *",
+    "description": "India 340/10  v Sri Lanka 51/2 *",
     "status": "Live/Recent"
   },
   {
-    "title": "India Women Under-19s v Pakistan Women Under-19s",
+    "title": "India Women Under-19s 188/4  v Pakistan Women Under-19s 89/10 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1566121.html?CMP=OTC-RSS ",
-    "away": "India Women Under-19s",
-    "home": "Pakistan Women Under-19s",
-    "description": "India Women Under-19s v Pakistan Women Under-19s",
+    "away": "India Women Under-19s 188/4",
+    "home": "Pakistan Women Under-19s 89/10 *",
+    "description": "India Women Under-19s 188/4  v Pakistan Women Under-19s 89/10 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Dubai Capitals v MI Emirates",
+    "title": "Dubai Capitals 142/4 * v MI Emirates 140/9 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1557470.html?CMP=OTC-RSS ",
-    "away": "Dubai Capitals",
-    "home": "MI Emirates",
-    "description": "Dubai Capitals v MI Emirates",
+    "away": "Dubai Capitals 142/4 *",
+    "home": "MI Emirates 140/9",
+    "description": "Dubai Capitals 142/4 * v MI Emirates 140/9 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Srinagar Ke Veer v Tiigers Of Kolkata",
+    "title": "Srinagar Ke Veer 46/1 * v Tiigers Of Kolkata 79/8 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1564780.html?CMP=OTC-RSS ",
-    "away": "Srinagar Ke Veer",
-    "home": "Tiigers Of Kolkata",
-    "description": "Srinagar Ke Veer v Tiigers Of Kolkata",
+    "away": "Srinagar Ke Veer 46/1 *",
+    "home": "Tiigers Of Kolkata 79/8",
+    "description": "Srinagar Ke Veer 46/1 * v Tiigers Of Kolkata 79/8 ",
     "status": "Live/Recent"
   },
   {
