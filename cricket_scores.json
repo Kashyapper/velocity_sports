@@ -1,106 +1,98 @@
 [
   {
-    "title": "Peshawar Region Blues 115/10  v Sialkot Region Blues 248/10 &  155/7 *",
-    "link": "http://www.cricinfo.com/ci/engine/match/1561042.html?CMP=OTC-RSS ",
-    "away": "Peshawar Region Blues 115/10",
-    "home": "Sialkot Region Blues 248/10 &  155/7 *",
-    "description": "Peshawar Region Blues 115/10  v Sialkot Region Blues 248/10 &  155/7 *",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Abu Dhabi Knight Riders 196/6 * v Dubai Capitals 194/5 ",
-    "link": "http://www.cricinfo.com/ci/engine/match/1557472.html?CMP=OTC-RSS ",
-    "away": "Abu Dhabi Knight Riders 196/6 *",
-    "home": "Dubai Capitals 194/5",
-    "description": "Abu Dhabi Knight Riders 196/6 * v Dubai Capitals 194/5 ",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "New Zealand Women v Bangladesh Women",
-    "link": "http://www.cricinfo.com/ci/engine/match/1539523.html?CMP=OTC-RSS ",
-    "away": "New Zealand Women",
-    "home": "Bangladesh Women",
-    "description": "New Zealand Women v Bangladesh Women",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Italy v Uganda",
+    "title": "Italy 271/6 * v Uganda 269/8 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1561118.html?CMP=OTC-RSS ",
-    "away": "Italy",
-    "home": "Uganda",
-    "description": "Italy v Uganda",
+    "away": "Italy 271/6 *",
+    "home": "Uganda 269/8",
+    "description": "Italy 271/6 * v Uganda 269/8 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Kuwait v United Arab Emirates",
+    "title": "Kuwait 208/3 * v United Arab Emirates 205/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1561119.html?CMP=OTC-RSS ",
-    "away": "Kuwait",
-    "home": "United Arab Emirates",
-    "description": "Kuwait v United Arab Emirates",
+    "away": "Kuwait 208/3 *",
+    "home": "United Arab Emirates 205/10",
+    "description": "Kuwait 208/3 * v United Arab Emirates 205/10 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Bagmati Province Women v Koshi Province Women",
+    "title": "Bagmati Province Women 99/8 * v Koshi Province Women 118/2 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1565363.html?CMP=OTC-RSS ",
-    "away": "Bagmati Province Women",
-    "home": "Koshi Province Women",
-    "description": "Bagmati Province Women v Koshi Province Women",
+    "away": "Bagmati Province Women 99/8 *",
+    "home": "Koshi Province Women 118/2",
+    "description": "Bagmati Province Women 99/8 * v Koshi Province Women 118/2 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Sri Lanka Women v Australia Women",
+    "title": "Sri Lanka Women 192/10  v Australia Women 195/5 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1563431.html?CMP=OTC-RSS ",
-    "away": "Sri Lanka Women",
-    "home": "Australia Women",
-    "description": "Sri Lanka Women v Australia Women",
+    "away": "Sri Lanka Women 192/10",
+    "home": "Australia Women 195/5 *",
+    "description": "Sri Lanka Women 192/10  v Australia Women 195/5 *",
     "status": "Live/Recent"
   },
   {
-    "title": "India Women Under-19s v Thailand Women Under-19s",
+    "title": "India Women Under-19s 182/4  v Thailand Women Under-19s 78/8 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1566124.html?CMP=OTC-RSS ",
-    "away": "India Women Under-19s",
-    "home": "Thailand Women Under-19s",
-    "description": "India Women Under-19s v Thailand Women Under-19s",
+    "away": "India Women Under-19s 182/4",
+    "home": "Thailand Women Under-19s 78/8 *",
+    "description": "India Women Under-19s 182/4  v Thailand Women Under-19s 78/8 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Gandaki Province Women v Sudur Paschim Province Women",
+    "title": "Gandaki Province Women 106/6  v Sudur Paschim Province Women 89/8 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1565364.html?CMP=OTC-RSS ",
-    "away": "Gandaki Province Women",
-    "home": "Sudur Paschim Province Women",
-    "description": "Gandaki Province Women v Sudur Paschim Province Women",
+    "away": "Gandaki Province Women 106/6",
+    "home": "Sudur Paschim Province Women 89/8 *",
+    "description": "Gandaki Province Women 106/6  v Sudur Paschim Province Women 89/8 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Karnali Province Women v Madhesh Province Women",
+    "title": "Karnali Province Women 50/10 * v Madhesh Province Women 116/8 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1565365.html?CMP=OTC-RSS ",
-    "away": "Karnali Province Women",
-    "home": "Madhesh Province Women",
-    "description": "Karnali Province Women v Madhesh Province Women",
+    "away": "Karnali Province Women 50/10 *",
+    "home": "Madhesh Province Women 116/8",
+    "description": "Karnali Province Women 50/10 * v Madhesh Province Women 116/8 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Brisbane Heat v Sydney Sixers",
+    "title": "Brisbane Heat 169/10 * v Sydney Sixers 225/4 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1545499.html?CMP=OTC-RSS ",
-    "away": "Brisbane Heat",
-    "home": "Sydney Sixers",
-    "description": "Brisbane Heat v Sydney Sixers",
+    "away": "Brisbane Heat 169/10 *",
+    "home": "Sydney Sixers 225/4",
+    "description": "Brisbane Heat 169/10 * v Sydney Sixers 225/4 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Indonesia Women Under-19s v Pakistan Women Under-19s",
+    "title": "Indonesia Women Under-19s 77/9 * v Pakistan Women Under-19s 131/7 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1566125.html?CMP=OTC-RSS ",
-    "away": "Indonesia Women Under-19s",
-    "home": "Pakistan Women Under-19s",
-    "description": "Indonesia Women Under-19s v Pakistan Women Under-19s",
+    "away": "Indonesia Women Under-19s 77/9 *",
+    "home": "Pakistan Women Under-19s 131/7",
+    "description": "Indonesia Women Under-19s 77/9 * v Pakistan Women Under-19s 131/7 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Ahmedabad Lions v Falcon Risers Hyderabad",
+    "title": "Ahmedabad Lions 133/1  v Falcon Risers Hyderabad 7 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1564783.html?CMP=OTC-RSS ",
-    "away": "Ahmedabad Lions",
-    "home": "Falcon Risers Hyderabad",
-    "description": "Ahmedabad Lions v Falcon Risers Hyderabad",
+    "away": "Ahmedabad Lions 133/1",
+    "home": "Falcon Risers Hyderabad 7 *",
+    "description": "Ahmedabad Lions 133/1  v Falcon Risers Hyderabad 7 *",
+    "status": "Live/Recent"
+  },
+  {
+    "title": "West Indies Women v Pakistan Women",
+    "link": "http://www.cricinfo.com/ci/engine/match/1564611.html?CMP=OTC-RSS ",
+    "away": "West Indies Women",
+    "home": "Pakistan Women",
+    "description": "West Indies Women v Pakistan Women",
+    "status": "Live/Recent"
+  },
+  {
+    "title": "Sydney Thunder v Adelaide Strikers",
+    "link": "http://www.cricinfo.com/ci/engine/match/1545500.html?CMP=OTC-RSS ",
+    "away": "Sydney Thunder",
+    "home": "Adelaide Strikers",
+    "description": "Sydney Thunder v Adelaide Strikers",
     "status": "Live/Recent"
   }
 ]
