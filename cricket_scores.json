@@ -1,10 +1,10 @@
 [
   {
-    "title": "Australia v New Zealand 240/4 *",
+    "title": "Australia v New Zealand 247/5 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1528712.html?CMP=OTC-RSS ",
     "away": "Australia",
-    "home": "New Zealand 240/4 *",
-    "description": "Australia v New Zealand 240/4 *",
+    "home": "New Zealand 247/5 *",
+    "description": "Australia v New Zealand 247/5 *",
     "status": "Live/Recent"
   },
   {
@@ -80,35 +80,19 @@
     "status": "Live/Recent"
   },
   {
-    "title": "Dubai Capitals 168/7  v MI Emirates 163/10 *",
-    "link": "http://www.cricinfo.com/ci/engine/match/1557474.html?CMP=OTC-RSS ",
-    "away": "Dubai Capitals 168/7",
-    "home": "MI Emirates 163/10 *",
-    "description": "Dubai Capitals 168/7  v MI Emirates 163/10 *",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Ahmedabad Lions 115/4 * v Delhi Superheros 112/10 ",
-    "link": "http://www.cricinfo.com/ci/engine/match/1564794.html?CMP=OTC-RSS ",
-    "away": "Ahmedabad Lions 115/4 *",
-    "home": "Delhi Superheros 112/10",
-    "description": "Ahmedabad Lions 115/4 * v Delhi Superheros 112/10 ",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "West Indies Women 170/4 * v Pakistan Women",
+    "title": "West Indies Women 295/7  v Pakistan Women 199/8 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1564612.html?CMP=OTC-RSS ",
-    "away": "West Indies Women 170/4 *",
-    "home": "Pakistan Women",
-    "description": "West Indies Women 170/4 * v Pakistan Women",
+    "away": "West Indies Women 295/7",
+    "home": "Pakistan Women 199/8 *",
+    "description": "West Indies Women 295/7  v Pakistan Women 199/8 *",
     "status": "Live/Recent"
   },
   {
-    "title": "New Zealand Women v Bangladesh Women",
+    "title": "New Zealand Women v Bangladesh Women 143/5 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1539524.html?CMP=OTC-RSS ",
     "away": "New Zealand Women",
-    "home": "Bangladesh Women",
-    "description": "New Zealand Women v Bangladesh Women",
+    "home": "Bangladesh Women 143/5 *",
+    "description": "New Zealand Women v Bangladesh Women 143/5 *",
     "status": "Live/Recent"
   },
   {
