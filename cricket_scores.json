@@ -40,11 +40,11 @@
     "status": "Live/Recent"
   },
   {
-    "title": "Colombo Cricket Club 113 &  100/9 * v Moors Sports Club 251/9 ",
+    "title": "Colombo Cricket Club 100/9 &  113 * v Moors Sports Club 251/9 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1560163.html?CMP=OTC-RSS ",
-    "away": "Colombo Cricket Club 113 &  100/9 *",
+    "away": "Colombo Cricket Club 100/9 &  113 *",
     "home": "Moors Sports Club 251/9",
-    "description": "Colombo Cricket Club 113 &  100/9 * v Moors Sports Club 251/9 ",
+    "description": "Colombo Cricket Club 100/9 &  113 * v Moors Sports Club 251/9 ",
     "status": "Live/Recent"
   },
   {
@@ -56,27 +56,27 @@
     "status": "Live/Recent"
   },
   {
-    "title": "South Africa 119/8 * v England 372/10 ",
+    "title": "South Africa 150/10  v England 372/10 &  88/2 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1525671.html?CMP=OTC-RSS ",
-    "away": "South Africa 119/8 *",
-    "home": "England 372/10",
-    "description": "South Africa 119/8 * v England 372/10 ",
+    "away": "South Africa 150/10",
+    "home": "England 372/10 &  88/2 *",
+    "description": "South Africa 150/10  v England 372/10 &  88/2 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Mountaineers 414/7  v Mid West Rhinos 69/2 *",
+    "title": "Mountaineers 414/7 &  11 * v Mid West Rhinos 235/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1559790.html?CMP=OTC-RSS ",
-    "away": "Mountaineers 414/7",
-    "home": "Mid West Rhinos 69/2 *",
-    "description": "Mountaineers 414/7  v Mid West Rhinos 69/2 *",
+    "away": "Mountaineers 414/7 &  11 *",
+    "home": "Mid West Rhinos 235/10",
+    "description": "Mountaineers 414/7 &  11 * v Mid West Rhinos 235/10 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Matabeleland Tuskers 13/1 * v Mashonaland Eagles 328/10 ",
+    "title": "Matabeleland Tuskers 136/4 * v Mashonaland Eagles 328/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1559791.html?CMP=OTC-RSS ",
-    "away": "Matabeleland Tuskers 13/1 *",
+    "away": "Matabeleland Tuskers 136/4 *",
     "home": "Mashonaland Eagles 328/10",
-    "description": "Matabeleland Tuskers 13/1 * v Mashonaland Eagles 328/10 ",
+    "description": "Matabeleland Tuskers 136/4 * v Mashonaland Eagles 328/10 ",
     "status": "Live/Recent"
   },
   {
@@ -112,14 +112,6 @@
     "status": "Live/Recent"
   },
   {
-    "title": "Melbourne Stars 157/5 * v Adelaide Strikers 155/5 ",
-    "link": "http://www.cricinfo.com/ci/engine/match/1545502.html?CMP=OTC-RSS ",
-    "away": "Melbourne Stars 157/5 *",
-    "home": "Adelaide Strikers 155/5",
-    "description": "Melbourne Stars 157/5 * v Adelaide Strikers 155/5 ",
-    "status": "Live/Recent"
-  },
-  {
     "title": "Bangladesh Women Under-19s 86/10 * v India Women Under-19s 141/4 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1566129.html?CMP=OTC-RSS ",
     "away": "Bangladesh Women Under-19s 86/10 *",
@@ -128,27 +120,35 @@
     "status": "Live/Recent"
   },
   {
-    "title": "Falcon Risers Hyderabad 51/5 * v Tiigers Of Kolkata",
+    "title": "Falcon Risers Hyderabad 120/9  v Tiigers Of Kolkata 85/8 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1564788.html?CMP=OTC-RSS ",
-    "away": "Falcon Risers Hyderabad 51/5 *",
-    "home": "Tiigers Of Kolkata",
-    "description": "Falcon Risers Hyderabad 51/5 * v Tiigers Of Kolkata",
+    "away": "Falcon Risers Hyderabad 120/9",
+    "home": "Tiigers Of Kolkata 85/8 *",
+    "description": "Falcon Risers Hyderabad 120/9  v Tiigers Of Kolkata 85/8 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Chennai Singams v Delhi Superheros",
+    "title": "Chennai Singams 79/1 * v Delhi Superheros 73/5 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1564789.html?CMP=OTC-RSS ",
-    "away": "Chennai Singams",
-    "home": "Delhi Superheros",
-    "description": "Chennai Singams v Delhi Superheros",
+    "away": "Chennai Singams 79/1 *",
+    "home": "Delhi Superheros 73/5",
+    "description": "Chennai Singams 79/1 * v Delhi Superheros 73/5 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Dubai Capitals v Gulf Giants",
+    "title": "Dubai Capitals 100/8 * v Gulf Giants 164/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1557475.html?CMP=OTC-RSS ",
-    "away": "Dubai Capitals",
-    "home": "Gulf Giants",
-    "description": "Dubai Capitals v Gulf Giants",
+    "away": "Dubai Capitals 100/8 *",
+    "home": "Gulf Giants 164/10",
+    "description": "Dubai Capitals 100/8 * v Gulf Giants 164/10 ",
+    "status": "Live/Recent"
+  },
+  {
+    "title": "Sydney Thunder v Sydney Sixers",
+    "link": "http://www.cricinfo.com/ci/engine/match/1545503.html?CMP=OTC-RSS ",
+    "away": "Sydney Thunder",
+    "home": "Sydney Sixers",
+    "description": "Sydney Thunder v Sydney Sixers",
     "status": "Live/Recent"
   }
 ]
