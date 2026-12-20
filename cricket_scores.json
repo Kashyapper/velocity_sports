@@ -1,66 +1,26 @@
 [
   {
-    "title": "Australia 9 &  363/10 * v New Zealand 329/8 &  384/10 ",
+    "title": "Australia 363/10 &  9 * v New Zealand 329/8 &  384/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1528712.html?CMP=OTC-RSS ",
-    "away": "Australia 9 &  363/10 *",
+    "away": "Australia 363/10 &  9 *",
     "home": "New Zealand 329/8 &  384/10",
-    "description": "Australia 9 &  363/10 * v New Zealand 329/8 &  384/10 ",
+    "description": "Australia 363/10 &  9 * v New Zealand 329/8 &  384/10 ",
     "status": "Live/Recent"
   },
   {
-    "title": "South Africa 332/10 &  150/10 * v England 372/10 &  328/8 ",
-    "link": "http://www.cricinfo.com/ci/engine/match/1525671.html?CMP=OTC-RSS ",
-    "away": "South Africa 332/10 &  150/10 *",
-    "home": "England 372/10 &  328/8",
-    "description": "South Africa 332/10 &  150/10 * v England 372/10 &  328/8 ",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Mountaineers 414/7 &  215/4  v Mid West Rhinos 235/10 &  256/10 *",
-    "link": "http://www.cricinfo.com/ci/engine/match/1559790.html?CMP=OTC-RSS ",
-    "away": "Mountaineers 414/7 &  215/4",
-    "home": "Mid West Rhinos 235/10 &  256/10 *",
-    "description": "Mountaineers 414/7 &  215/4  v Mid West Rhinos 235/10 &  256/10 *",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Matabeleland Tuskers 416/10 &  106/7 * v Mashonaland Eagles 328/10 &  193/10 ",
-    "link": "http://www.cricinfo.com/ci/engine/match/1559791.html?CMP=OTC-RSS ",
-    "away": "Matabeleland Tuskers 416/10 &  106/7 *",
-    "home": "Mashonaland Eagles 328/10 &  193/10",
-    "description": "Matabeleland Tuskers 416/10 &  106/7 * v Mashonaland Eagles 328/10 &  193/10 ",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Chennai Singams 99/8  v Srinagar Ke Veer 69/6 *",
-    "link": "http://www.cricinfo.com/ci/engine/match/1564793.html?CMP=OTC-RSS ",
-    "away": "Chennai Singams 99/8",
-    "home": "Srinagar Ke Veer 69/6 *",
-    "description": "Chennai Singams 99/8  v Srinagar Ke Veer 69/6 *",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Abu Dhabi Knight Riders 145 * v Gulf Giants 144/4 ",
-    "link": "http://www.cricinfo.com/ci/engine/match/1557476.html?CMP=OTC-RSS ",
-    "away": "Abu Dhabi Knight Riders 145 *",
-    "home": "Gulf Giants 144/4",
-    "description": "Abu Dhabi Knight Riders 145 * v Gulf Giants 144/4 ",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "West Indies Women v Pakistan Women 184/7 *",
+    "title": "West Indies Women 149/6 * v Pakistan Women 209/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1564613.html?CMP=OTC-RSS ",
-    "away": "West Indies Women",
-    "home": "Pakistan Women 184/7 *",
-    "description": "West Indies Women v Pakistan Women 184/7 *",
+    "away": "West Indies Women 149/6 *",
+    "home": "Pakistan Women 209/10",
+    "description": "West Indies Women 149/6 * v Pakistan Women 209/10 ",
     "status": "Live/Recent"
   },
   {
-    "title": "New Zealand Women v Bangladesh Women",
+    "title": "New Zealand Women v Bangladesh Women 66/2 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1539525.html?CMP=OTC-RSS ",
     "away": "New Zealand Women",
-    "home": "Bangladesh Women",
-    "description": "New Zealand Women v Bangladesh Women",
+    "home": "Bangladesh Women 66/2 *",
+    "description": "New Zealand Women v Bangladesh Women 66/2 *",
     "status": "Live/Recent"
   },
   {
