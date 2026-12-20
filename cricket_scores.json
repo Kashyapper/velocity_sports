@@ -1,10 +1,10 @@
 [
   {
-    "title": "Australia 363/10  v New Zealand 384/10 &  25 *",
+    "title": "Australia 363/10  v New Zealand 56/1 &  384/10 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1528712.html?CMP=OTC-RSS ",
     "away": "Australia 363/10",
-    "home": "New Zealand 384/10 &  25 *",
-    "description": "Australia 363/10  v New Zealand 384/10 &  25 *",
+    "home": "New Zealand 56/1 &  384/10 *",
+    "description": "Australia 363/10  v New Zealand 56/1 &  384/10 *",
     "status": "Live/Recent"
   },
   {
@@ -32,11 +32,11 @@
     "status": "Live/Recent"
   },
   {
-    "title": "Ace Capital Cricket Club 124/3 &  155/10 * v Tamil Union Cricket and Athletic Club 441/10 ",
+    "title": "Ace Capital Cricket Club 155/10 &  124/3 * v Tamil Union Cricket and Athletic Club 441/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1560161.html?CMP=OTC-RSS ",
-    "away": "Ace Capital Cricket Club 124/3 &  155/10 *",
+    "away": "Ace Capital Cricket Club 155/10 &  124/3 *",
     "home": "Tamil Union Cricket and Athletic Club 441/10",
-    "description": "Ace Capital Cricket Club 124/3 &  155/10 * v Tamil Union Cricket and Athletic Club 441/10 ",
+    "description": "Ace Capital Cricket Club 155/10 &  124/3 * v Tamil Union Cricket and Athletic Club 441/10 ",
     "status": "Live/Recent"
   },
   {
@@ -56,35 +56,27 @@
     "status": "Live/Recent"
   },
   {
-    "title": "South Africa 150/10 &  160/2 * v England 328/8 &  372/10 ",
+    "title": "South Africa 160/2 &  150/10 * v England 372/10 &  328/8 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1525671.html?CMP=OTC-RSS ",
-    "away": "South Africa 150/10 &  160/2 *",
-    "home": "England 328/8 &  372/10",
-    "description": "South Africa 150/10 &  160/2 * v England 328/8 &  372/10 ",
+    "away": "South Africa 160/2 &  150/10 *",
+    "home": "England 372/10 &  328/8",
+    "description": "South Africa 160/2 &  150/10 * v England 372/10 &  328/8 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Mountaineers 414/7 &  215/4  v Mid West Rhinos 101/2 &  235/10 *",
+    "title": "Mountaineers 215/4 &  414/7  v Mid West Rhinos 235/10 &  101/2 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1559790.html?CMP=OTC-RSS ",
-    "away": "Mountaineers 414/7 &  215/4",
-    "home": "Mid West Rhinos 101/2 &  235/10 *",
-    "description": "Mountaineers 414/7 &  215/4  v Mid West Rhinos 101/2 &  235/10 *",
+    "away": "Mountaineers 215/4 &  414/7",
+    "home": "Mid West Rhinos 235/10 &  101/2 *",
+    "description": "Mountaineers 215/4 &  414/7  v Mid West Rhinos 235/10 &  101/2 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Matabeleland Tuskers 416/10  v Mashonaland Eagles 328/10 &  17/1 *",
+    "title": "Matabeleland Tuskers 416/10  v Mashonaland Eagles 17/1 &  328/10 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1559791.html?CMP=OTC-RSS ",
     "away": "Matabeleland Tuskers 416/10",
-    "home": "Mashonaland Eagles 328/10 &  17/1 *",
-    "description": "Matabeleland Tuskers 416/10  v Mashonaland Eagles 328/10 &  17/1 *",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "South Africa Women 236/10 * v India Women 366/5 ",
-    "link": "http://www.cricinfo.com/ci/engine/match/1543894.html?CMP=OTC-RSS ",
-    "away": "South Africa Women 236/10 *",
-    "home": "India Women 366/5",
-    "description": "South Africa Women 236/10 * v India Women 366/5 ",
+    "home": "Mashonaland Eagles 17/1 &  328/10 *",
+    "description": "Matabeleland Tuskers 416/10  v Mashonaland Eagles 17/1 &  328/10 *",
     "status": "Live/Recent"
   },
   {
