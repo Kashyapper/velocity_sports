@@ -1,42 +1,58 @@
 [
   {
-    "title": "Sydney Sixers v Melbourne Renegades",
+    "title": "Sydney Sixers 203/8 * v Melbourne Renegades 228/9 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1545506.html?CMP=OTC-RSS ",
-    "away": "Sydney Sixers",
-    "home": "Melbourne Renegades",
-    "description": "Sydney Sixers v Melbourne Renegades",
+    "away": "Sydney Sixers 203/8 *",
+    "home": "Melbourne Renegades 228/9",
+    "description": "Sydney Sixers 203/8 * v Melbourne Renegades 228/9 ",
     "status": "Live/Recent"
   },
   {
-    "title": "South Africa Women v India Women",
+    "title": "South Africa Women 2 * v India Women 378/5 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1543895.html?CMP=OTC-RSS ",
-    "away": "South Africa Women",
-    "home": "India Women",
-    "description": "South Africa Women v India Women",
+    "away": "South Africa Women 2 *",
+    "home": "India Women 378/5",
+    "description": "South Africa Women 2 * v India Women 378/5 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Bengaluru Strikers v Majhi Mumbai",
+    "title": "Bengaluru Strikers 71/8 * v Majhi Mumbai 114/6 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1564796.html?CMP=OTC-RSS ",
-    "away": "Bengaluru Strikers",
-    "home": "Majhi Mumbai",
-    "description": "Bengaluru Strikers v Majhi Mumbai",
+    "away": "Bengaluru Strikers 71/8 *",
+    "home": "Majhi Mumbai 114/6",
+    "description": "Bengaluru Strikers 71/8 * v Majhi Mumbai 114/6 ",
     "status": "Live/Recent"
   },
   {
-    "title": "India v Sri Lanka",
+    "title": "India 117/3 * v Sri Lanka 168/8 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1529238.html?CMP=OTC-RSS ",
-    "away": "India",
-    "home": "Sri Lanka",
-    "description": "India v Sri Lanka",
+    "away": "India 117/3 *",
+    "home": "Sri Lanka 168/8",
+    "description": "India 117/3 * v Sri Lanka 168/8 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Delhi Superheros v Tiigers Of Kolkata",
+    "title": "Delhi Superheros 36/1 * v Tiigers Of Kolkata 92/9 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1564797.html?CMP=OTC-RSS ",
-    "away": "Delhi Superheros",
-    "home": "Tiigers Of Kolkata",
-    "description": "Delhi Superheros v Tiigers Of Kolkata",
+    "away": "Delhi Superheros 36/1 *",
+    "home": "Tiigers Of Kolkata 92/9",
+    "description": "Delhi Superheros 36/1 * v Tiigers Of Kolkata 92/9 ",
+    "status": "Live/Recent"
+  },
+  {
+    "title": "New Zealand Women v Bangladesh Women",
+    "link": "http://www.cricinfo.com/ci/engine/match/1539526.html?CMP=OTC-RSS ",
+    "away": "New Zealand Women",
+    "home": "Bangladesh Women",
+    "description": "New Zealand Women v Bangladesh Women",
+    "status": "Live/Recent"
+  },
+  {
+    "title": "Adelaide Strikers v Sydney Thunder",
+    "link": "http://www.cricinfo.com/ci/engine/match/1545507.html?CMP=OTC-RSS ",
+    "away": "Adelaide Strikers",
+    "home": "Sydney Thunder",
+    "description": "Adelaide Strikers v Sydney Thunder",
     "status": "Live/Recent"
   }
 ]
