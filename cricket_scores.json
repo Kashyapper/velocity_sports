@@ -1,34 +1,34 @@
 [
   {
-    "title": "New Zealand Women 163/5 * v Bangladesh Women 162/10 ",
-    "link": "http://www.cricinfo.com/ci/engine/match/1539526.html?CMP=OTC-RSS ",
-    "away": "New Zealand Women 163/5 *",
-    "home": "Bangladesh Women 162/10",
-    "description": "New Zealand Women 163/5 * v Bangladesh Women 162/10 ",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Adelaide Strikers v Sydney Thunder",
+    "title": "Adelaide Strikers 135/6 * v Sydney Thunder 133/9 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1545507.html?CMP=OTC-RSS ",
-    "away": "Adelaide Strikers",
-    "home": "Sydney Thunder",
-    "description": "Adelaide Strikers v Sydney Thunder",
+    "away": "Adelaide Strikers 135/6 *",
+    "home": "Sydney Thunder 133/9",
+    "description": "Adelaide Strikers 135/6 * v Sydney Thunder 133/9 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Ahmedabad Lions v Chennai Singams",
+    "title": "Ahmedabad Lions 92/5  v Chennai Singams 99/6 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1564798.html?CMP=OTC-RSS ",
-    "away": "Ahmedabad Lions",
-    "home": "Chennai Singams",
-    "description": "Ahmedabad Lions v Chennai Singams",
+    "away": "Ahmedabad Lions 92/5",
+    "home": "Chennai Singams 99/6 *",
+    "description": "Ahmedabad Lions 92/5  v Chennai Singams 99/6 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Delhi Superheros v Srinagar Ke Veer",
+    "title": "Delhi Superheros 82/5 * v Srinagar Ke Veer",
     "link": "http://www.cricinfo.com/ci/engine/match/1564799.html?CMP=OTC-RSS ",
-    "away": "Delhi Superheros",
+    "away": "Delhi Superheros 82/5 *",
     "home": "Srinagar Ke Veer",
-    "description": "Delhi Superheros v Srinagar Ke Veer",
+    "description": "Delhi Superheros 82/5 * v Srinagar Ke Veer",
+    "status": "Live/Recent"
+  },
+  {
+    "title": "Melbourne Renegades v Hobart Hurricanes",
+    "link": "http://www.cricinfo.com/ci/engine/match/1545508.html?CMP=OTC-RSS ",
+    "away": "Melbourne Renegades",
+    "home": "Hobart Hurricanes",
+    "description": "Melbourne Renegades v Hobart Hurricanes",
     "status": "Live/Recent"
   }
 ]
