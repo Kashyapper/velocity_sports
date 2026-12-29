@@ -1,10 +1,10 @@
 [
   {
-    "title": "Australia 228/10  v New Zealand 346/7 *",
+    "title": "Australia 228/10 &  101/1 * v New Zealand 374/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1528713.html?CMP=OTC-RSS ",
-    "away": "Australia 228/10",
-    "home": "New Zealand 346/7 *",
-    "description": "Australia 228/10  v New Zealand 346/7 *",
+    "away": "Australia 228/10 &  101/1 *",
+    "home": "New Zealand 374/10",
+    "description": "Australia 228/10 &  101/1 * v New Zealand 374/10 ",
     "status": "Live/Recent"
   },
   {
@@ -16,11 +16,11 @@
     "status": "Live/Recent"
   },
   {
-    "title": "Burgher Recreation Club 142/10 &  111/4 * v Badureliya Sports Club 179/10 ",
+    "title": "Burgher Recreation Club 111/4 &  142/10 * v Badureliya Sports Club 179/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1560165.html?CMP=OTC-RSS ",
-    "away": "Burgher Recreation Club 142/10 &  111/4 *",
+    "away": "Burgher Recreation Club 111/4 &  142/10 *",
     "home": "Badureliya Sports Club 179/10",
-    "description": "Burgher Recreation Club 142/10 &  111/4 * v Badureliya Sports Club 179/10 ",
+    "description": "Burgher Recreation Club 111/4 &  142/10 * v Badureliya Sports Club 179/10 ",
     "status": "Live/Recent"
   },
   {
@@ -56,11 +56,11 @@
     "status": "Live/Recent"
   },
   {
-    "title": "Tamil Union Cricket and Athletic Club 106/4 &  103/10 * v Bloomfield Cricket and Athletic Club 446/10 ",
+    "title": "Tamil Union Cricket and Athletic Club 103/10 &  106/4 * v Bloomfield Cricket and Athletic Club 446/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1560168.html?CMP=OTC-RSS ",
-    "away": "Tamil Union Cricket and Athletic Club 106/4 &  103/10 *",
+    "away": "Tamil Union Cricket and Athletic Club 103/10 &  106/4 *",
     "home": "Bloomfield Cricket and Athletic Club 446/10",
-    "description": "Tamil Union Cricket and Athletic Club 106/4 &  103/10 * v Bloomfield Cricket and Athletic Club 446/10 ",
+    "description": "Tamil Union Cricket and Athletic Club 103/10 &  106/4 * v Bloomfield Cricket and Athletic Club 446/10 ",
     "status": "Live/Recent"
   },
   {
@@ -77,14 +77,6 @@
     "away": "Nepal APF Club 159/10",
     "home": "Sudur Paschim Province 37/5 *",
     "description": "Nepal APF Club 159/10  v Sudur Paschim Province 37/5 *",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Srinagar Ke Veer 106/10  v Tiigers Of Kolkata 101/8 *",
-    "link": "http://www.cricinfo.com/ci/engine/match/1564807.html?CMP=OTC-RSS ",
-    "away": "Srinagar Ke Veer 106/10",
-    "home": "Tiigers Of Kolkata 101/8 *",
-    "description": "Srinagar Ke Veer 106/10  v Tiigers Of Kolkata 101/8 *",
     "status": "Live/Recent"
   },
   {
@@ -229,6 +221,14 @@
     "away": "Chennai Singams",
     "home": "Majhi Mumbai",
     "description": "Chennai Singams v Majhi Mumbai",
+    "status": "Live/Recent"
+  },
+  {
+    "title": "South Africa Women v India Women",
+    "link": "http://www.cricinfo.com/ci/engine/match/1548869.html?CMP=OTC-RSS ",
+    "away": "South Africa Women",
+    "home": "India Women",
+    "description": "South Africa Women v India Women",
     "status": "Live/Recent"
   }
 ]
