@@ -1,26 +1,26 @@
 [
   {
-    "title": "Australia 233/4 &  228/10 * v New Zealand 374/10 ",
+    "title": "Australia 324/7 &  228/10 * v New Zealand 374/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1528713.html?CMP=OTC-RSS ",
-    "away": "Australia 233/4 &  228/10 *",
+    "away": "Australia 324/7 &  228/10 *",
     "home": "New Zealand 374/10",
-    "description": "Australia 233/4 &  228/10 * v New Zealand 374/10 ",
+    "description": "Australia 324/7 &  228/10 * v New Zealand 374/10 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Burgher Recreation Club 369/7 &  142/10  v Badureliya Sports Club 49 &  179/10 *",
+    "title": "Burgher Recreation Club 369/7 &  142/10  v Badureliya Sports Club 179/10 &  49 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1560165.html?CMP=OTC-RSS ",
     "away": "Burgher Recreation Club 369/7 &  142/10",
-    "home": "Badureliya Sports Club 49 &  179/10 *",
-    "description": "Burgher Recreation Club 369/7 &  142/10  v Badureliya Sports Club 49 &  179/10 *",
+    "home": "Badureliya Sports Club 179/10 &  49 *",
+    "description": "Burgher Recreation Club 369/7 &  142/10  v Badureliya Sports Club 179/10 &  49 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Colts Cricket Club 470/10  v Kurunegala Youth Cricket Club 187/6 &  292/10 *",
+    "title": "Colts Cricket Club 470/10  v Kurunegala Youth Cricket Club 292/10 &  187/6 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1560164.html?CMP=OTC-RSS ",
     "away": "Colts Cricket Club 470/10",
-    "home": "Kurunegala Youth Cricket Club 187/6 &  292/10 *",
-    "description": "Colts Cricket Club 470/10  v Kurunegala Youth Cricket Club 187/6 &  292/10 *",
+    "home": "Kurunegala Youth Cricket Club 292/10 &  187/6 *",
+    "description": "Colts Cricket Club 470/10  v Kurunegala Youth Cricket Club 292/10 &  187/6 *",
     "status": "Live/Recent"
   },
   {
@@ -40,19 +40,19 @@
     "status": "Live/Recent"
   },
   {
-    "title": "Panadura Sports Club 218/10  v Ace Capital Cricket Club 241/7 &  336/10 *",
+    "title": "Panadura Sports Club 218/10  v Ace Capital Cricket Club 336/10 &  241/7 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1560167.html?CMP=OTC-RSS ",
     "away": "Panadura Sports Club 218/10",
-    "home": "Ace Capital Cricket Club 241/7 &  336/10 *",
-    "description": "Panadura Sports Club 218/10  v Ace Capital Cricket Club 241/7 &  336/10 *",
+    "home": "Ace Capital Cricket Club 336/10 &  241/7 *",
+    "description": "Panadura Sports Club 218/10  v Ace Capital Cricket Club 336/10 &  241/7 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Madhesh Province 150/10 &  109/7 * v Tribhuwan Army Club 197/10 &  241/10 ",
+    "title": "Madhesh Province 109/7 &  150/10 * v Tribhuwan Army Club 241/10 &  197/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1568178.html?CMP=OTC-RSS ",
-    "away": "Madhesh Province 150/10 &  109/7 *",
-    "home": "Tribhuwan Army Club 197/10 &  241/10",
-    "description": "Madhesh Province 150/10 &  109/7 * v Tribhuwan Army Club 197/10 &  241/10 ",
+    "away": "Madhesh Province 109/7 &  150/10 *",
+    "home": "Tribhuwan Army Club 241/10 &  197/10",
+    "description": "Madhesh Province 109/7 &  150/10 * v Tribhuwan Army Club 241/10 &  197/10 ",
     "status": "Live/Recent"
   },
   {
@@ -64,11 +64,11 @@
     "status": "Live/Recent"
   },
   {
-    "title": "Canterbury v Auckland",
+    "title": "Canterbury v Auckland 61/2 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1558095.html?CMP=OTC-RSS ",
     "away": "Canterbury",
-    "home": "Auckland",
-    "description": "Canterbury v Auckland",
+    "home": "Auckland 61/2 *",
+    "description": "Canterbury v Auckland 61/2 *",
     "status": "Live/Recent"
   },
   {
