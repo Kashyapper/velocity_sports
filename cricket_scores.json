@@ -16,14 +16,6 @@
     "status": "Live/Recent"
   },
   {
-    "title": "Brisbane Heat 159/2 * v Hobart Hurricanes 155/7 ",
-    "link": "http://www.cricinfo.com/ci/engine/match/1545517.html?CMP=OTC-RSS ",
-    "away": "Brisbane Heat 159/2 *",
-    "home": "Hobart Hurricanes 155/7",
-    "description": "Brisbane Heat 159/2 * v Hobart Hurricanes 155/7 ",
-    "status": "Live/Recent"
-  },
-  {
     "title": "Central Districts v Canterbury",
     "link": "http://www.cricinfo.com/ci/engine/match/1558098.html?CMP=OTC-RSS ",
     "away": "Central Districts",
@@ -40,6 +32,22 @@
     "status": "Live/Recent"
   },
   {
+    "title": "Vidarbha v Chhattisgarh",
+    "link": "http://www.cricinfo.com/ci/engine/match/1546928.html?CMP=OTC-RSS ",
+    "away": "Vidarbha",
+    "home": "Chhattisgarh",
+    "description": "Vidarbha v Chhattisgarh",
+    "status": "Live/Recent"
+  },
+  {
+    "title": "Mumbai v Uttar Pradesh",
+    "link": "http://www.cricinfo.com/ci/engine/match/1546929.html?CMP=OTC-RSS ",
+    "away": "Mumbai",
+    "home": "Uttar Pradesh",
+    "description": "Mumbai v Uttar Pradesh",
+    "status": "Live/Recent"
+  },
+  {
     "title": "Wellington v Otago",
     "link": "http://www.cricinfo.com/ci/engine/match/1558100.html?CMP=OTC-RSS ",
     "away": "Wellington",
@@ -53,6 +61,14 @@
     "away": "Sydney Thunder",
     "home": "Perth Scorchers",
     "description": "Sydney Thunder v Perth Scorchers",
+    "status": "Live/Recent"
+  },
+  {
+    "title": "Falcon Risers Hyderabad v Majhi Mumbai",
+    "link": "http://www.cricinfo.com/ci/engine/match/1564810.html?CMP=OTC-RSS ",
+    "away": "Falcon Risers Hyderabad",
+    "home": "Majhi Mumbai",
+    "description": "Falcon Risers Hyderabad v Majhi Mumbai",
     "status": "Live/Recent"
   }
 ]
