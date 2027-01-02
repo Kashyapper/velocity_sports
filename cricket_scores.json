@@ -1,74 +1,50 @@
 [
   {
-    "title": "Madhesh Province 159/9 * v Nepal Police Club 317/8 ",
+    "title": "Madhesh Province 170/10  v Nepal Police Club 317/8 &  75/3 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1568180.html?CMP=OTC-RSS ",
-    "away": "Madhesh Province 159/9 *",
-    "home": "Nepal Police Club 317/8",
-    "description": "Madhesh Province 159/9 * v Nepal Police Club 317/8 ",
+    "away": "Madhesh Province 170/10",
+    "home": "Nepal Police Club 317/8 &  75/3 *",
+    "description": "Madhesh Province 170/10  v Nepal Police Club 317/8 &  75/3 *",
     "status": "Live/Recent"
   },
   {
-    "title": "Lumbini Province 46/3 &  83/10 * v Nepal APF Club 187/10 ",
+    "title": "Lumbini Province 104/7 &  83/10 * v Nepal APF Club 187/10 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1568181.html?CMP=OTC-RSS ",
-    "away": "Lumbini Province 46/3 &  83/10 *",
+    "away": "Lumbini Province 104/7 &  83/10 *",
     "home": "Nepal APF Club 187/10",
-    "description": "Lumbini Province 46/3 &  83/10 * v Nepal APF Club 187/10 ",
+    "description": "Lumbini Province 104/7 &  83/10 * v Nepal APF Club 187/10 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Central Districts v Canterbury",
-    "link": "http://www.cricinfo.com/ci/engine/match/1558098.html?CMP=OTC-RSS ",
-    "away": "Central Districts",
-    "home": "Canterbury",
-    "description": "Central Districts v Canterbury",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Northern Districts 184/6 * v Auckland 224/7 ",
-    "link": "http://www.cricinfo.com/ci/engine/match/1558099.html?CMP=OTC-RSS ",
-    "away": "Northern Districts 184/6 *",
-    "home": "Auckland 224/7",
-    "description": "Northern Districts 184/6 * v Auckland 224/7 ",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Vidarbha 189/1 * v Chhattisgarh 260/9 ",
+    "title": "Vidarbha 263/4 * v Chhattisgarh 260/9 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1546928.html?CMP=OTC-RSS ",
-    "away": "Vidarbha 189/1 *",
+    "away": "Vidarbha 263/4 *",
     "home": "Chhattisgarh 260/9",
-    "description": "Vidarbha 189/1 * v Chhattisgarh 260/9 ",
+    "description": "Vidarbha 263/4 * v Chhattisgarh 260/9 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Mumbai 232/3 * v Uttar Pradesh 327/8 ",
+    "title": "Mumbai 330/4 * v Uttar Pradesh 327/8 ",
     "link": "http://www.cricinfo.com/ci/engine/match/1546929.html?CMP=OTC-RSS ",
-    "away": "Mumbai 232/3 *",
+    "away": "Mumbai 330/4 *",
     "home": "Uttar Pradesh 327/8",
-    "description": "Mumbai 232/3 * v Uttar Pradesh 327/8 ",
+    "description": "Mumbai 330/4 * v Uttar Pradesh 327/8 ",
     "status": "Live/Recent"
   },
   {
-    "title": "Wellington v Otago",
-    "link": "http://www.cricinfo.com/ci/engine/match/1558100.html?CMP=OTC-RSS ",
-    "away": "Wellington",
-    "home": "Otago",
-    "description": "Wellington v Otago",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Sydney Thunder 146/5 * v Perth Scorchers",
-    "link": "http://www.cricinfo.com/ci/engine/match/1545518.html?CMP=OTC-RSS ",
-    "away": "Sydney Thunder 146/5 *",
-    "home": "Perth Scorchers",
-    "description": "Sydney Thunder 146/5 * v Perth Scorchers",
-    "status": "Live/Recent"
-  },
-  {
-    "title": "Falcon Risers Hyderabad v Majhi Mumbai",
+    "title": "Falcon Risers Hyderabad 137/5  v Majhi Mumbai 133/6 *",
     "link": "http://www.cricinfo.com/ci/engine/match/1564810.html?CMP=OTC-RSS ",
-    "away": "Falcon Risers Hyderabad",
-    "home": "Majhi Mumbai",
-    "description": "Falcon Risers Hyderabad v Majhi Mumbai",
+    "away": "Falcon Risers Hyderabad 137/5",
+    "home": "Majhi Mumbai 133/6 *",
+    "description": "Falcon Risers Hyderabad 137/5  v Majhi Mumbai 133/6 *",
+    "status": "Live/Recent"
+  },
+  {
+    "title": "Sydney Sixers v Adelaide Strikers",
+    "link": "http://www.cricinfo.com/ci/engine/match/1545519.html?CMP=OTC-RSS ",
+    "away": "Sydney Sixers",
+    "home": "Adelaide Strikers",
+    "description": "Sydney Sixers v Adelaide Strikers",
     "status": "Live/Recent"
   }
 ]
